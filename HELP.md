@@ -7,6 +7,17 @@
 - Gradle 8.0 or higher (or use `./gradlew` for the included wrapper)
 - Docker & Docker Compose (optional, for running with ELK stack)
 
+### Configuration
+
+**For local development:**
+Copy `.env.example` to `.env` and update credentials as needed:
+```bash
+cp .env.example .env
+# Edit .env with your desired values (default test/test is fine for dev)
+```
+
+⚠️ **Important:** `.env` is in `.gitignore` and should never be committed. Actual credentials are kept local.
+
 ### Build the Project
 ```bash
 # Using Gradle wrapper (macOS/Linux)

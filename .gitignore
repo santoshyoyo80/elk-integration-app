@@ -41,3 +41,8 @@ gradle-app.setting
 # OS
 .DS_Store
 Thumbs.db
+
+# Environment Variables (NEVER commit credentials)
+.env
+.env.local
+.env.*.local
